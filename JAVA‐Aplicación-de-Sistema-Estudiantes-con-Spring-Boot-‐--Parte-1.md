@@ -53,31 +53,31 @@ spring.jpa.show-sql: Se establecspring.main.web-application-type: Define el tipo
 
 El fragmento de código que proporcionaste es una configuración en XML para el marco de registro (logging) Logback. Logback es una biblioteca de registro en Java que proporciona una configuración altamente flexible y potente para la generación y administración de registros en aplicaciones.
 
-<?xml version="1.0" encoding="UTF-8"?>: Declara que el archivo es un documento XML con versión 1.0 y codificación UTF-8.
+`<?xml version="1.0" encoding="UTF-8"?>`: Declara que el archivo es un documento XML con versión 1.0 y codificación UTF-8.
 
-<configuration>: Elemento raíz que engloba toda la configuración de Logback.
+`<configuration>`: Elemento raíz que engloba toda la configuración de Logback.
 
-<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">:
+`<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">:`
 
 Define un "appender" con nombre "STDOUT".
 Utiliza la clase ConsoleAppender, lo que significa que se mostrarán los registros en la consola.
-<encoder>: Define cómo se formatearán los registros antes de mostrarlos.
+`<encoder>`: Define cómo se formatearán los registros antes de mostrarlos.
 
-<pattern>: Define el patrón de formato para los registros:
+`<pattern>`: Define el patrón de formato para los registros:
 [%thread] %-5level: %logger - %msg%n: Cada registro incluirá el nombre del hilo, el nivel de registro, el nombre del logger y el mensaje.
-</encoder>: Finaliza la configuración del formato de registro.
+`</encoder>`: Finaliza la configuración del formato de registro.
 
-</appender>: Finaliza la configuración del appender.
+`</appender>`: Finaliza la configuración del appender.
 
-<root level="info">:
+`<root level="info">`:
 
 Establece el nivel de registro raíz para la aplicación en "info".
 Solo se registrarán mensajes con nivel "info" o superior.
 <appender-ref ref="STDOUT"/>: Hace referencia al appender definido ("STDOUT") como destino para los registros de nivel "info" y superior.
 
-</root>: Finaliza la configuración del nivel de registro raíz.
+`</root>`: Finaliza la configuración del nivel de registro raíz.
 
-</configuration>: Cierra el elemento raíz de la configuración de Logback.
+`</configuration>`: Cierra el elemento raíz de la configuración de Logback.
 
 Este archivo de configuración Logback define cómo se formatearán y mostrarán los registros de una aplicación Java en la consola. Los registros con nivel "info" y superior se mostrarán en un formato específico que incluye detalles como el nombre del hilo, el nivel de registro, el nombre del logger y el mensaje.
 

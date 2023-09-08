@@ -22,17 +22,3 @@ Utilizamos  una biblioteca llamada Lombok para ahorrar tiempo escribiendo códig
 
 
 
-
-
-Creamos el Paquete (package utn.estudiantes.servicio;): Este código pertenece al paquete utn.estudiantes.servicio. Los paquetes en Java son una forma de organizar y agrupar clases relacionadas. En este caso, parece que este código se refiere a un servicio relacionado con estudiantes en una universidad.
-se realizan dos importaciones
-
-import utn.estudiantes.modelo.Estudiante;: Esto importa la clase Estudiante desde el paquete utn.estudiantes.modelo. Esto significa que este código podría estar relacionado con el manejo de objetos de tipo Estudiante.
-
-import java.util.List;: Esto importa la interfaz List del paquete java.util. Esta importación indica que se utilizarán listas en algún lugar de este código.
-
-Declaración de la clase (public class EstudianteServicio implements iEstudianteServicio { ... }): Aquí se define una clase llamada EstudianteServicio que implementa la interfaz iEstudianteServicio. 
-
-public class EstudianteServicio: Esto declara la clase EstudianteServicio como pública, lo que significa que esta clase puede ser utilizada desde otros paquetes y clases.
-
-implements iEstudianteServicio: Esto indica que la clase EstudianteServicio implementa la interfaz iEstudianteServicio. Esto significa que la clase debe proporcionar implementaciones para todos los métodos definidos en la interfaz iEstudianteServicio.

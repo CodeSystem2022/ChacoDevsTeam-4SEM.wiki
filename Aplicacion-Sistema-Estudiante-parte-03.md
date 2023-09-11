@@ -6,7 +6,7 @@
 
 # `Integrantes`
 
-## `Espinola Renzo, Gutierrez Agustin, Juan Carlos Gutierrez, Gimenez Tatiana`
+## `Renzo Espinola, Agustin Gutierrez, Juan Carlos Gutierrez, Tatiana Giménez Ríos`
 
 # `CODIGO`
 

@@ -19,7 +19,7 @@
 
 ## **PYTHON**
 
-### 1. Laboratorio de usuario
+### 1. [Laboratorio de usuario](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Laboratorio-de-Usuario)
 ### 2. [Sistema de Numeracion, Exponencial e Infinitos](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON-%E2%80%90-Chaco-Devs.-Team-Tercera-Semana)
 
 ## **NODE**

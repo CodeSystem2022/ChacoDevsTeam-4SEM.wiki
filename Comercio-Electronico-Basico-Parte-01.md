@@ -5,7 +5,7 @@
 
 # `INTEGRANTES`
 
-### `Renzo Espinola, Balbuena Nicolas, Natalia Gutierrez, Federico`
+### `Renzo Espinola, Nicolas Balbuena , Natalia Gutierrez, Federico Valdes`
 
 ## `CODIGO`
 

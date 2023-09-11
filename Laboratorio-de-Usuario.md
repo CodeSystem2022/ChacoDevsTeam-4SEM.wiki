@@ -4,7 +4,7 @@
 
 # `INTEGRANTES`
 
-## `Espinola Renzo, Alejo Gutierrez, Ivan Matias, Gimenez Tatiana`
+## `Renzo Espinola, Alejo Gutierrez, Matias Ivan, Tatiana Giménez Ríos`
 
 # `CODIGO`
 

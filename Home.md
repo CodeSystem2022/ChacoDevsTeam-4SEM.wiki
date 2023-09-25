@@ -8,6 +8,7 @@
 
 ### 1. [E-commerce Básico Parte 01](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Comercio-Electronico-Basico-Parte-01)
 ### 1. [E-commerce Básico Parte 02](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/E%E2%80%90commerce-B%C3%A1sico-Parte-02)
+### 2. [Proyecto con STACK‐PERN por Daniel Guerrero ‐> Parte 1](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVASCRIPT%E2%80%90-Proyecto-con-STACK%E2%80%90PERN-por-Daniel-Guerrero-%E2%80%90--Parte-1)
 
 ## **JAVA**
 
@@ -17,12 +18,13 @@
 
 ### 3. [Aplicación de Sistema Estudiantes con Spring Boot -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVA%E2%80%90Aplicaci%C3%B3n-de-Sistema-Estudiantes-con-Spring-Boot-%E2%80%90-Parte-2)
 
-### 4. [Proyecto tienda de libros con SpringBoot y Swing](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVA-%E2%80%90-Proyecto-tienda-de-libros-con-Springboot-y-Swing.)
+### 4. [Proyecto tienda de libros con SpringBoot y Swing -> Parte 1](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVA-%E2%80%90-Proyecto-tienda-de-libros-con-Springboot-y-Swing.)
 
 ## **PYTHON**
 
 ### 1. [Laboratorio de usuario](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Laboratorio-de-Usuario)
 ### 2. [Sistema de Numeracion, Exponencial e Infinitos](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON-%E2%80%90-Chaco-Devs.-Team-Tercera-Semana)
+### 3. [Profundizando en Strings](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON-%E2%80%90-Profundizando-en-Strings)
 
 ## **NODE**
 

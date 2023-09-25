@@ -1,6 +1,6 @@
 <p align="center">
-    <img width="33%" src="https://user-images.githubusercontent.com/70241433/232641212-badd6137-4ffe-4135-8e15-f29a619b83db.png"> 
-    <img width="710" src="https://www.freecodecamp.org/news/content/images/size/w2000/2020/03/PERN.png">
+    <img width="500" src="https://user-images.githubusercontent.com/70241433/232641212-badd6137-4ffe-4135-8e15-f29a619b83db.png"> 
+    <img width="500" src="https://www.freecodecamp.org/news/content/images/size/w2000/2020/03/PERN.png">
 </p>
 
 Este es el comienzo de un proyecto backend en Node.js que utiliza el framework Express para manejar solicitudes HTTP relacionadas con la autenticación de usuarios y las tareas. Los archivos de controladores manejan la lógica de negocio y las respuestas a las solicitudes, mientras que los archivos de rutas definen las rutas y asignan las funciones de controlador correspondientes. El archivo app.js es el punto de entrada del servidor y define los middlewares necesarios, mientras que el archivo index.js inicia el servidor en el puerto 3000.

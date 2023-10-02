@@ -19,7 +19,7 @@
 ### 3. [Aplicación de Sistema Estudiantes con Spring Boot -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVA%E2%80%90Aplicaci%C3%B3n-de-Sistema-Estudiantes-con-Spring-Boot-%E2%80%90-Parte-2)
 ### 4. [Aplicación de Sistema Estudiantes con Spring Boot -> Parte 3]()
 ### 5. [Aplicación de Sistema Estudiantes con Spring Boot -> Parte 4]()
-### 6. [Proyecto tienda de libros con SpringBoot y Swing -> Parte 1](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVA-%E2%80%90-Proyecto-tienda-de-libros-con-Springboot-y-Swing.)
+### 6. [Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 1](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVA-%E2%80%90-Proyecto-tienda-de-libros-con-Springboot-y-Swing.)
 ### 7. [Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Proyecto-Tienda-de-Libros-con-SpringBoot-y-Swing-%E2%80%90--Parte-02)
 
 ## **PYTHON**

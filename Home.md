@@ -11,6 +11,7 @@
 ### 3. [E-commerce Básico Parte 3]()
 ### 4. [E-commerce Básico Parte 4]()
 ### 5. [Proyecto con STACK‐PERN por Daniel Guerrero ‐> Parte 1](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVASCRIPT%E2%80%90-Proyecto-con-STACK%E2%80%90PERN-por-Daniel-Guerrero-%E2%80%90--Parte-1)
+### 6. [Proyecto con STACK-PERN por Daniel Guerrero -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Proyecto-con-StackPern-por-Daniel-Guerrero-%E2%80%90--Parte-2)
 
 ## **JAVA**
 

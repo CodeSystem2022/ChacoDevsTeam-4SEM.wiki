@@ -3,8 +3,144 @@
     <img width="33%" src="https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/assets/103543709/5d11f639-51f4-446d-b490-27cfb8908e7d">
 </p>
 
-# clase EstudianteServicio:
 
+# `Integrantes`
+
+## `Federico valdez,Juan Carlos Gutierrez,Alejo Gutierrez,Natalia Gutierrez`
+
+# `CODIGO`
+
+
+    public class EstudianteServicio implements  iEstudianteServicio{
+    @Autowired
+    private EstudianteRepositorio estudianteRepositorio;
+
+    @Override
+    public List<Estudiante> ListarEstudiantes() {
+        List<Estudiante> estudiantes = estudianteRepositorio.findAll();
+        return estudiantes;
+    }
+
+    @Override
+    public Estudiante buscarEstudaintePorId(Integer idEstudainte) {
+        Estudiante estudiante = estudianteRepositorio.findById(idEstudainte).orElse(null);
+        return estudiante;
+    }
+
+    @Override
+    public void guardarEstudiante(Estudiante estudiante) {
+
+    }
+
+    @Override
+    public void eliminarEstudiante(Estudiante estudiante) {
+
+    }
+    }package utn.estudiantes;
+
+    import org.springframework.boot.CommandLineRunner;
+    import org.springframework.boot.SpringApplication;
+    import org.springframework.boot.autoconfigure.SpringBootApplication;
+ 
+    @SpringBootApplication
+    public class EstudiantesApplication {
+    public class EstudiantesApplication implements CommandLineRunner {
+
+	public static void main(String[] args) {
+		SpringApplication.run(EstudiantesApplication.class, args);
+	}
+
+	@Override
+	public void run(String... args) throws Exception {
+
+	}
+      }
+
+    public Estudiante buscarEstudaintePorId(Integer idEstudainte) {
+
+    @Override
+    public void guardarEstudiante(Estudiante estudiante) {
+
+        estudianteRepositorio.save(estudiante);
+    }
+
+    @Override
+    public void eliminarEstudiante(Estudiante estudiante) {
+
+        estudianteRepositorio.delete(estudiante);
+    }
+     }
+     import org.springframework.boot.CommandLineRunner;
+     import org.springframework.boot.SpringApplication;
+     import org.springframework.boot.autoconfigure.SpringBootApplication;
+     import org.slf4j.Logger;
+     import org.slf4j.Logger.Factory;
+     import org.springframework.beans.factory.annotatio.Autowired;
+     import utn.estudiantes.servicio.EstudianteServicio;
+
+
+
+
+     @SpringBootApplication
+     public class EstudiantesApplication implements CommandLineRunner {
+	@Autowired
+	private EstudianteServicio estudianteServicio;
+	private static final Logger logger = LoggerFactory.getLogger(EstudiantesApplication.class);
+
+
+	String nl = System.lineSeparator();
+
+
+	public static void main(String[] args) {
+		logger.info("iniciando la aplicacion ...");
+		//Levantar la fabrica de Spring
+		SpringApplication.run(EstudiantesApplication.class, args);
+		logger.info("Aolicacion Finalizada!");
+	}
+
+	@Override
+	public void run(String... args) throws Exception {
+
+		logger.info("Ejecutando el metodo Run de Spring...");
+		logger.info("Ejecutando el metodo Run de Spring...");
+	}
+        }
+		logger.info("iniciando la aplicacion ...");
+		//Levantar la fabrica de Spring
+		SpringApplication.run(EstudiantesApplication.class, args);
+		logger.info("Aolicacion Finalizada!");
+		logger.info("Aplicacion Finalizada!");
+	}
+
+	@Override
+	public void run(String... args) throws Exception {
+		logger.info("Ejecutando el metodo Run de Spring...");
+		logger.info("Ejecutando el metodo Run de Spring...");
+		logger.info(nl+"Ejecutando el metodo Run de Spring..."+nl);
+	}
+        }
+
+
+
+        #Evitar que se cree el esquema nuevamente
+        spring.jpa.hibernate.ddl-auto=none
+        spring.jpa.show-sql=true
+        spring.jpa.show-sql=false
+        #Desactivar el tomcat
+        spring.main.web-application-type=none
+  
+            <!-- %logger{36} - Abbreviate -->
+
+            <!-- [Date and time] [Thread] LoggingLevel : LoggerName - Logging message -->
+            <pattern>[%thread] %-5level: %logger - %msg%n</pattern>
+            <!-- <pattern>[%thread] %-5level: %logger - %msg%n</pattern>-->
+            <pattern>%msg</pattern>
+           </encoder>
+           </appender>
+
+## `EXPLICACION`
+
+clase EstudianteServicio:
 Esta clase es un servicio de Spring que proporciona métodos para trabajar con objetos de tipo Estudiante. Algunos detalles clave son:
 
 Anotaciones:

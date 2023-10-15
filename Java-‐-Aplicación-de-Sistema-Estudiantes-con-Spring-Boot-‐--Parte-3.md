@@ -3,7 +3,7 @@
     <img width="33%" src="https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/assets/103543709/5d11f639-51f4-446d-b490-27cfb8908e7d">
 </p>
 
-lase EstudianteServicio:
+# clase EstudianteServicio:
 
 Esta clase es un servicio de Spring que proporciona métodos para trabajar con objetos de tipo Estudiante. Algunos detalles clave son:
 

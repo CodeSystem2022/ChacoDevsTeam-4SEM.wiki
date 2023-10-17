@@ -27,7 +27,7 @@
 
 ### 1. [Laboratorio de usuario](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Laboratorio-de-Usuario)
 ### 2. [Sistema de Numeración, Exponencial e Infinitos](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON-%E2%80%90-Chaco-Devs.-Team-Tercera-Semana)
-### 3. [Sistemas Numéricos y String]()
+### 3. [Sistemas Numéricos y String](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Sistemas-Num%C3%A9ricos-y-String)
 ### 4. [Profundizando en Strings](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON-%E2%80%90-Profundizando-en-Strings)
 ### 5. [Profundizando en Strings -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON%E2%80%90Profundizando-en-String-%E2%80%90--Parte-2)
 

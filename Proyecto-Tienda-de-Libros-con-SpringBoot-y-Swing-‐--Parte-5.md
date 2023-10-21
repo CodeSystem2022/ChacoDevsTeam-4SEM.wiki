@@ -39,3 +39,5 @@ Este método se encarga de configurar los componentes de la interfaz gráfica. E
 Este método se utiliza para actualizar la tabla de libros. Primero, limpia el modelo de la tabla (tablaModeloLibros) y luego obtiene la lista de libros desde la base de datos a través del servicio libroServicio. Itera a través de la lista de libros y agrega cada libro como una fila en la tabla. Cada fila contiene el ID del libro, su nombre, autor, precio y existencias.
 
 En resumen, esta clase proporciona una interfaz gráfica para que los usuarios agreguen, modifiquen y eliminen libros de una base de datos utilizando un servicio de libros (libroServicio). Los métodos se encargan de manejar las interacciones del usuario y las operaciones en la base de datos.
+
+GIT URL : https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/tree/master/JAVA/Leccion03/tienda_libros

@@ -5,7 +5,7 @@
 
 ## _Integrantes_
 
-### _`Renzo Alejo Espinola, Ludmila Barrios, Gutierrez Agustin`_
+### _`Renzo Alejo Espinola, Ludmila Rossi, Gutierrez Agustin`_
 
 # _Explicacion_ 
 

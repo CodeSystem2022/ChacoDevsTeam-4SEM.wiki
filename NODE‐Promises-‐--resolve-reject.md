@@ -3,16 +3,17 @@
 </p>
 
 # Funciones hola, hablar y adios:
-hola(nombre): Esta función toma un argumento nombre y devuelve una promesa. Dentro de la promesa, hay un temporizador que espera 1 segundo (setTimeout) antes de imprimir "Hola [nombre]" en la consola y resolver la promesa con el mismo nombre.
 
-## hablar(nombre): Similar a hola, esta función también toma un argumento nombre y devuelve una promesa. Después de un segundo de espera, imprime "bla bla bla bla" en la consola y resuelve la promesa con el mismo nombre.
+**_hola(nombre):_** Esta función toma un argumento nombre y devuelve una promesa. Dentro de la promesa, hay un temporizador que espera 1 segundo (setTimeout) antes de imprimir "Hola [nombre]" en la consola y resolver la promesa con el mismo nombre.
 
-## adios(nombre): Al igual que las anteriores, toma un argumento nombre y devuelve una promesa. Después de un segundo de espera, imprime "Adios [nombre]" en la consola y rechaza la promesa con el mensaje de error "Hay un error".
+**_hablar(nombre):_** Similar a hola, esta función también toma un argumento nombre y devuelve una promesa. Después de un segundo de espera, imprime "bla bla bla bla" en la consola y resuelve la promesa con el mismo nombre.
 
-## Uso de Promesas:
+**_adios(nombre):_** Al igual que las anteriores, toma un argumento nombre y devuelve una promesa. Después de un segundo de espera, imprime "Adios [nombre]" en la consola y rechaza la promesa con el mensaje de error "Hay un error".
+
+### **Uso de Promesas:**
 console.log('Iniciando el proceso... ');: Imprime "Iniciando el proceso..." en la consola.
 
-## hola('Ariel'): Se llama a la función hola con el argumento "Ariel". Como hola devuelve una promesa, puedes encadenar métodos then para manejar el resultado de la promesa.
+hola('Ariel'): Se llama a la función hola con el argumento "Ariel". Como hola devuelve una promesa, puedes encadenar métodos then para manejar el resultado de la promesa.
 
 .then(hablar): Después de que la promesa devuelta por hola se resuelve, se llama a la función hablar (sin ejecutarla, solo se pasa como referencia). Esto es posible porque hablar también devuelve una promesa.
 

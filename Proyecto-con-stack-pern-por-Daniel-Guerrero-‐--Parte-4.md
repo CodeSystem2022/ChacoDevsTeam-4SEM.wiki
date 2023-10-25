@@ -26,5 +26,4 @@
 
 
 
-
-# https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/blob/master/README.md#node---callback-hell---factorizar-o-sufrir
+(https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/blob/master/README.md#javascript---proyecto-con-stack-pern-por-daniel-guerrero---parte-4)

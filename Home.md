@@ -13,6 +13,7 @@
 ### 5. [Proyecto con STACK‐PERN por Daniel Guerrero ‐> Parte 1](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVASCRIPT%E2%80%90-Proyecto-con-STACK%E2%80%90PERN-por-Daniel-Guerrero-%E2%80%90--Parte-1)
 ### 6. [Proyecto con STACK-PERN por Daniel Guerrero -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Proyecto-con-StackPern-por-Daniel-Guerrero-%E2%80%90--Parte-2)
 ### 7. [Proyecto con STACK-PERN por Daniel Guerrero -> Parte 3](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Javascript-%E2%80%90-Proyecto-con-stack-pern-por-Daniel-Guerrero-%E2%80%90--Parte-3)
+### 8. [Proyecto con stack pern por Daniel Guerrero -> Parte 4](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Proyecto-con-stack-pern-por-Daniel-Guerrero-%E2%80%90--Parte-4)
 
 ## **JAVA**
 
@@ -42,5 +43,7 @@
 ### 3. [Profundizamos la teoría de Node](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/NODE%E2%80%90Profundizamos-la-teor%C3%ADa-de-Node)
 ### 4. [Ejecutamos viendo la asincronía de Node](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Ejecutamos-viendo-la-asincron%C3%ADa-de-Node)
 ### 5. [Herramientas de desarrollo y produccion](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/NODE%E2%80%90Herramientas-de-desarrollo-y-producci%C3%B3n)
-### 6. [Promises -> resolve reject](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/NODE%E2%80%90Promises-%E2%80%90--resolve-reject)
+### 6. [Callbacks -> Cómo gestionar algo asíncrono](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/6.-Clase-08-callbacks-%E2%80%90--C%C3%B3mo-gestionar-algo-as%C3%ADncrono)
+
+### 8. [Promises -> resolve reject](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/NODE%E2%80%90Promises-%E2%80%90--resolve-reject)
 

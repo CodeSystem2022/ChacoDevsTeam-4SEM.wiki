@@ -5,7 +5,7 @@
 
 # _Integrantes_
 
-## `Matias Borda, Gutierrez Agustin, Natalia Gutierrez, Juan Valladares, Federico`
+## `Matias Borda, Gutierrez Agustin, Natalia Gutierrez, Juan Valladares, Federico Valdes`
 
 
 ## _Expliacion del Codigo_ 

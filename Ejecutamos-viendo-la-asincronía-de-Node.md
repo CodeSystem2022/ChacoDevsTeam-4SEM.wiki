@@ -4,7 +4,7 @@
 
 ## _Integrantes_
 
-### `Nicolas Balbuena y Tatiana Rios`
+### `Nicolas Balbuena y Tatiana Giménez Ríos`
 
 ## _Explicacion_
 

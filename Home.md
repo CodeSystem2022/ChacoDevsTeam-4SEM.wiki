@@ -35,6 +35,7 @@
 ### 3. [Sistemas Numéricos y String](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Sistemas-Num%C3%A9ricos-y-String)
 ### 4. [Profundizando en Strings](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON-%E2%80%90-Profundizando-en-Strings)
 ### 5. [Profundizando en Strings -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON%E2%80%90Profundizando-en-String-%E2%80%90--Parte-2)
+### 8. [Python en Entorno Profesional -> Parte 1]()
 
 ## **NODE**
 
@@ -46,4 +47,5 @@
 ### 6. [Callbacks -> Cómo gestionar algo asíncrono](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/6.-Clase-08-callbacks-%E2%80%90--C%C3%B3mo-gestionar-algo-as%C3%ADncrono)
 
 ### 8. [Promises -> resolve reject](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/NODE%E2%80%90Promises-%E2%80%90--resolve-reject)
+### 9. [async await]()
 

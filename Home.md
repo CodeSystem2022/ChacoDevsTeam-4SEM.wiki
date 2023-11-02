@@ -25,7 +25,7 @@
 ### 6. [Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 1](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVA-%E2%80%90-Proyecto-tienda-de-libros-con-Springboot-y-Swing.)
 ### 7. [Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Proyecto-Tienda-de-Libros-con-SpringBoot-y-Swing-%E2%80%90--Parte-02)
 ### 8. [Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 3](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Java-%E2%80%90-Proyecto-Tienda-de-Libros-con-SpringBoot-y-Swing-%E2%80%90--Parte-3)
-### 9. [Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 4] FALTA WIKI
+### 9. [Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 4](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVA%E2%80%90-Proyecto-Tienda-de-Libros-con-SpringBoot-y-Swing-%E2%80%90--Parte-04)
 ### 10. [Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 5](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Proyecto-Tienda-de-Libros-con-SpringBoot-y-Swing-%E2%80%90--Parte-5#m%C3%A9todo-listarlibros)
 ### 11. [Proyecto Matías Carballo Parte 1](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/JAVA%E2%80%90Proyecto-Mat%C3%ADas-Carballo-Parte-1)
 

@@ -36,10 +36,10 @@
 ### 3. [Sistemas Numéricos y String](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Sistemas-Num%C3%A9ricos-y-String)
 ### 4. [Profundizando en Strings](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON-%E2%80%90-Profundizando-en-Strings)
 ### 5. [Profundizando en Strings -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON%E2%80%90Profundizando-en-String-%E2%80%90--Parte-2)
-### 8. [Python en Entorno Profesional -> Parte 1]()
-### 9. [Python en Entorno Profesional -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON%E2%80%90Python-en-Entorno-Profesional-%E2%80%90--Parte-2)
-### 10.  [Python en Entorno Profesional -> Parte 3]()
-### 11.  [Python en Entorno Profesional -> Parte 4](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Python-en-Entorno-Profesional-%E2%80%90--Parte-3)
+### 6. [Python en Entorno Profesional -> Parte 1]()
+### 7. [Python en Entorno Profesional -> Parte 2](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/PYTHON%E2%80%90Python-en-Entorno-Profesional-%E2%80%90--Parte-2)
+### 8.  [Python en Entorno Profesional -> Parte 3]()
+### 9.  [Python en Entorno Profesional -> Parte 4](https://github.com/CodeSystem2022/ChacoDevsTeam-4SEM/wiki/Python-en-Entorno-Profesional-%E2%80%90--Parte-3)
 
 ## **NODE**
 
